@@ -11,7 +11,7 @@ from mos65xx import FLAG_D, Cpu, SparseMemory  # noqa: E402
 
 HELD = json.loads((Path(__file__).resolve().parent / "part-differences.json").read_text())
 
-ROWS = HELD["rows"]
+ROWS: list[dict[str, Any]] = HELD["rows"]
 
 PARTS = HELD["columns"]
 

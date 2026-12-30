@@ -11,7 +11,7 @@ from mos65xx import Cpu, SparseMemory  # noqa: E402
 
 HELD = json.loads((Path(__file__).resolve().parent / "cmos-reserved.json").read_text())
 
-GROUPS = HELD["groups"]
+GROUPS: list[dict[str, Any]] = HELD["groups"]
 
 START = 0x0200
 
